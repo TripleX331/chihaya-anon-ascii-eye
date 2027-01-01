@@ -63,6 +63,7 @@ window.wallpaperPropertyListener.applyUserProperties({
 
 - [`千早爱音.html`](./千早爱音.html) — 完整可运行页面
 - [`anon-preview.png`](./anon-preview.png) — 单帧效果预览
+- [`LICENSE`](./LICENSE) — MIT 开源许可证
 - `.gitignore` — 忽略系统 / 编辑器垃圾文件
 
 ## 角色与声明
@@ -70,4 +71,9 @@ window.wallpaperPropertyListener.applyUserProperties({
 - 本作是非官方、非商业的粉丝向编程练习，与 Bushiroad、BanG Dream! 企划及 MyGO!!!!! 官方无关。
 - 千早爱音及《BanG Dream! It's MyGO!!!!!》相关角色、名称与设定版权归其权利人所有；本项目不包含任何官方立绘、卡面或音频素材，画面与预览图全部由代码实时绘制。
 - 角色外形与代表色资料参考：[萌娘百科 · 千早爱音](https://zh.moegirl.org.cn/zh-cn/%E5%8D%83%E6%97%A9%E7%88%B1%E9%9F%B3)、[BanG Dream! Wiki · Chihaya Anon](https://bandori.fandom.com/wiki/Chihaya_Anon)（代表色 `#FF8899`、粉色长发、浅灰瞳、心形项链等）。
-- 如需公开分发，请自行补充合适的开源许可证；角色相关二创发布前也请留意所在平台的同人规范。
+
+## 许可证
+
+本项目源代码、文档与原创程序化画面采用 [MIT License](./LICENSE) 开源，Copyright (c) 2027 TripleX331。
+
+MIT 许可证仅覆盖本项目自身的源代码、文档与原创程序化画面，不包含、也不授予千早爱音、《BanG Dream! It's MyGO!!!!!》或任何官方素材的相关权利；相关名称、角色、设定与素材版权归其权利人所有。公开转载本项目代码时请保留 MIT 版权与许可声明；角色二创发布前也请遵守权利人的同人规范。
