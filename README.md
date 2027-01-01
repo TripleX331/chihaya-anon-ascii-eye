@@ -24,7 +24,7 @@
 
 ## 使用
 
-直接用浏览器打开 [`千早爱音.html`](./千早爱音.html) 即可，无需服务器、构建或安装依赖（推荐 Chrome / Edge 等 Chromium 浏览器）。
+直接用浏览器打开 [`千早爱音.html`](./anon.html) 即可，无需服务器、构建或安装依赖（推荐 Chrome / Edge 等 Chromium 浏览器）。
 
 作为 Wallpaper Engine 网页壁纸载入时，会自动接收下面这些属性（属性名与原版保持一致）：
 
