@@ -1,0 +1,13 @@
+# OS / editor clutter
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+node_modules/
+
+# Local test and recording artifacts
+*.log
+*.tmp
+*.mp4
+*.webm
